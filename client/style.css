@@ -1,0 +1,41 @@
+body{
+    font-family: Arial;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+}
+
+h1{
+    text-align: center;
+}
+
+.form-box{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button{
+    padding: 10px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.product-card{
+    background: white;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
